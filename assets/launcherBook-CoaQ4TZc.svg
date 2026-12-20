@@ -1,0 +1,47 @@
+<svg class="cover-art" viewBox="0 0 260 326" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="sw-wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#faf4dd"/><stop offset="1" stop-color="#e7e5cc"/></linearGradient>
+<linearGradient id="sw-window-light" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dce6cc"/><stop offset=".6" stop-color="#faf6d9"/><stop offset="1" stop-color="#d8dfb7"/></linearGradient>
+<linearGradient id="sw-curtain" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fffbed"/><stop offset=".28" stop-color="#e7e4c9"/><stop offset=".5" stop-color="#fcfae9"/><stop offset=".75" stop-color="#ece8ce"/><stop offset="1" stop-color="#fffbed"/></linearGradient>
+<linearGradient id="sw-chair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a8b48a"/><stop offset="1" stop-color="#7e956f"/></linearGradient>
+<radialGradient id="sw-sun"><stop stop-color="#fff8d3" stop-opacity=".9"/><stop offset="1" stop-color="#fff8d3" stop-opacity="0"/></radialGradient>
+<pattern id="sw-floor" width="30" height="20" patternUnits="userSpaceOnUse"><path d="M0 20h30M15 0v20" fill="none" stroke="#b0ad8854" stroke-width=".6"/></pattern>
+<filter id="sw-grain"><feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".09"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+<clipPath id="sw-room-clip"><path d="M31 27h209v263H31z"/></clipPath>
+</defs>
+<path d="M25 16h221v293H25z" fill="none" stroke="#a5af86" stroke-width=".65"/><path d="M31 22h209v274H31z" fill="none" stroke="#d0d2ac" stroke-width=".6"/>
+<g clip-path="url(#sw-room-clip)">
+<path d="M31 27h209v263H31z" fill="url(#sw-wall)"/>
+<path d="M31 214h209v76H31z" fill="#dbd7b5"/><path d="M31 214h209v76H31z" fill="url(#sw-floor)"/>
+<path d="M31 209h209v6H31" fill="#c7c5a2"/><path d="M31 209h209" stroke="#efecd4" stroke-width="1.2"/>
+<path d="m76 145 105 4 59 111-126 27L52 236z" fill="#fff9d6" opacity=".68"/><path d="m125 150 7 1 71 119-7 2zM74 192l132-17 3 8-133 18z" fill="#b5bb9460"/>
+<rect x="62" y="47" width="140" height="136" rx="2" fill="#a9af8b"/><rect x="67" y="51" width="130" height="124" fill="url(#sw-window-light)"/>
+<circle cx="159" cy="79" r="19" fill="#fff8d6"/><path d="M68 132q28-22 54-9t75 0v51H68z" fill="#c5d2ab"/><path d="M68 151q21-19 52-11t77-1v36H68z" fill="#acbe95"/>
+<path d="M90 115h26v48H90z" fill="#d5c7a2"/><path d="m85 116 19-17 18 17z" fill="#b6b08c"/><path d="M97 128h6v9h-6M108 145h5v9h-5" fill="#f6efd1"/>
+<path d="M172 151q-13-13-7-29-12-7-5-17 0-12 10-14 11-9 17 6 11 4 6 17 8 10-2 21-1 14-19 16" fill="#9eb78c"/><path d="M178 117v58m0-33-10-13m10 22 9-13" stroke="#91a17b" stroke-width="1.4" fill="none"/>
+<path d="M64 47h137v5H64zM64 173h137v7H64z" fill="#fdf9df"/>
+<path d="M129 51h5v124h-5zM67 108h130v5H67z" fill="#f7f4dc"/><path d="M135 52v122M68 114h128" stroke="#b6b797" stroke-width=".8"/><path d="M64 47h137v132H64z" stroke="#c0c29e" fill="none" stroke-width="1.3"/>
+<path d="M52 42h163" stroke="#8b9473" stroke-width="2.2" stroke-linecap="round"/><circle cx="49" cy="42" r="3" fill="#a4aa87"/><circle cx="218" cy="42" r="3" fill="#a4aa87"/>
+<path d="M53 46h25q-6 41-8 76-3 30-20 66-9-2-14-7 19-69 17-135" fill="url(#sw-curtain)" opacity=".97"/>
+<path d="M61 47q3 44-9 99m17-99q-1 43-10 84M43 174l9-26" stroke="#c5c6a4" stroke-width=".7" fill="none"/><path d="m45 148 15 5" stroke="#b5ac7d" stroke-width="2"/>
+<path d="M188 46h25q-2 70 15 131-9 7-16 8-18-35-17-67-1-40-7-72" fill="url(#sw-curtain)" opacity=".96"/><path d="M200 47q5 53 6 93m1-93q-1 48 9 97m-9 12 10 23" stroke="#c5c6a4" stroke-width=".7" fill="none"/><path d="m204 148 15-3" stroke="#b5ac7d" stroke-width="2"/>
+<path d="M58 178h151v6H58z" fill="#e8e5ca" stroke="#bdc19d" stroke-width=".6"/><path d="M61 183h145" stroke="#a4ae89" stroke-width=".7"/>
+<!-- Ceramic planter, vine and a stack of well-loved books on the sill. -->
+<path d="m81 165 3 14h13l3-14z" fill="#b5bf94"/><path d="M81 165h19v3H81z" fill="#c9ceaa"/><path d="M91 164q-3-16 1-26m-2 16-9-8m10 1 10-7" stroke="#738c60" fill="none" stroke-width="1.2"/><path d="M89 150q-14-1-9-9 10-1 9 9M92 142q-5-13 3-14 8 6-3 14M95 146q1-12 10-8 2 8-10 8" fill="#8da475"/>
+<path d="M150 169h25v8h-25z" fill="#a6b194"/><path d="M151 170h23v5h-23" fill="#f8f0d5"/><path d="M146 164h30v5h-30z" fill="#c2b28a"/><path d="M147 165h27v2h-27" fill="#f6efd5"/>
+<!-- Bentwood reading chair. -->
+<ellipse cx="127" cy="263" rx="43" ry="9" fill="#8e987232"/><path d="m104 236-7 32m47-30 9 31" stroke="#8a7d58" stroke-width="4" stroke-linecap="round"/><path d="M92 225q-9-35-1-44 17-10 46-2 10 4 11 15l2 36z" fill="url(#sw-chair)" stroke="#85956c" stroke-width="1"/><path d="M96 192q15-10 39-3l3 29-39 5z" fill="#b8c29a"/><path d="M113 188v29" stroke="#a1b187" stroke-width=".8"/><path d="M96 223q24-8 48-1l6 13q-28 12-52 3z" fill="#aab88d"/><path d="M93 225q-11-2-9-10m63 11q12-2 10-14" stroke="#a08b61" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M98 237q21 5 48-2" stroke="#7f956a" fill="none"/>
+<!-- A linen throw, its fringe, and a quietly sleeping cat. -->
+<path d="m126 191 14 2 3 44 7 13-18 2-4-22z" fill="#ece6c9"/><path d="m131 194 5 47m-8-43 4 43" stroke="#c7c6a2" stroke-width=".7"/><path d="m134 249-1 6m5-6 1 6m3-7 2 6m2-8 2 5" stroke="#d2c4a3" stroke-width="1.2"/>
+<ellipse cx="111" cy="222" rx="17" ry="9" fill="#c5a67a"/><path d="M101 219q-6-9-2-12l6 4 5-3 4 7-3 8z" fill="#cfb18a"/><path d="m100 209 3 5m6-4-1 5" stroke="#b5966f" stroke-width=".7"/><path d="M100 219q2 2 4 0m4-1q2 2 4 0" stroke="#756b51" stroke-width=".9" fill="none"/><path d="M121 219q12 7 2 10-9 2-11-3" stroke="#b08c62" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<!-- Side table, tea and a half-read letter. -->
+<ellipse cx="178" cy="260" rx="23" ry="5" fill="#a4a58024"/><path d="m162 234-5 30m34-31 4 30m-20-30 1 33" stroke="#a68f63" stroke-width="2.2"/><ellipse cx="176" cy="231" rx="23" ry="6.6" fill="#c7b48a"/><ellipse cx="176" cy="229" rx="23" ry="6.2" fill="#e5d4ae" stroke="#c7b58b" stroke-width=".7"/><path d="m160 228 14-2 5 6-15 1z" fill="#faf4d9"/><path d="m164 228 8-.5m-7 2h7" stroke="#b1b294" stroke-width=".5"/><ellipse cx="182" cy="228" rx="7" ry="2" fill="#f8f2da"/><path d="M178 220h9l-1 7q-4 3-7 0z" fill="#f4f1d8" stroke="#b5b698" stroke-width=".6"/><path d="M187 221q7-1 4 4h-4" fill="none" stroke="#b0b398" stroke-width="1.2"/><ellipse cx="182.5" cy="220" rx="4.5" ry="1.2" fill="#a9a07b"/><path d="M181 216q-3-4 0-8m3 8q3-3 0-7" stroke="#fffbea" stroke-width="1" fill="none" opacity=".9"/>
+<!-- Floor plant and fine, uneven foliage. -->
+<path d="m205 250 5 24h19l5-24" fill="#b9ad88"/><ellipse cx="219.5" cy="250" rx="14.5" ry="4" fill="#d0c5a0"/><path d="M219 251q0-28 4-55m-4 41-13-17m15 3 12-18m-11 7-9-17" stroke="#7a8d61" stroke-width="1.5" fill="none"/>
+<path d="M216 235q-23-1-18-16 16-3 18 16M221 225q-2-21 14-22 8 12-14 22M221 213q-18-2-16-18 16-3 16 18M223 201q-5-20 7-23 12 10-7 23M219 247q-1-17 13-16 8 12-13 16" fill="#8da472"/>
+<path d="m213 259 2 11m5-13v14m5-14-1 14" stroke="#a19472" stroke-width=".7"/>
+<ellipse cx="151" cy="117" rx="82" ry="78" fill="url(#sw-sun)" opacity=".35"/>
+<g fill="#fffdf0" opacity=".85"><circle cx="149" cy="133" r=".9"/><circle cx="172" cy="151" r=".8"/><circle cx="153" cy="185" r=".7"/><circle cx="100" cy="151" r=".8"/><circle cx="169" cy="205" r=".8"/><circle cx="119" cy="162" r=".7"/></g>
+<rect x="31" y="27" width="209" height="263" fill="transparent" filter="url(#sw-grain)"/>
+</g><path d="M31 290h209" stroke="#c9cbaa" stroke-width=".7"/><path d="M116 299h13m10 0h13" stroke="#bbc19b" stroke-width=".7"/><circle cx="134" cy="299" r="1.3" fill="#a9b28e"/>
+</svg>

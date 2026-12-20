@@ -1,0 +1,1 @@
+import{r as e}from"./modelParameters-Dy7_Dg44.js";var t={baseUrl:``,apiKey:``,model:``,...e,maxRounds:0,maxToolCalls:0,contextWindow:128e3,reserveTokens:16384,keepRecentTokens:2e4,profiles:[]},n={splitRatio:.46,mobileTab:`agent`},r={console:!0,dom:!0,interaction:!0,networkMetadata:!0,screenshot:!1,storage:!0,virtualOrigin:!0,ai:!0};export{r as n,n as r,t};

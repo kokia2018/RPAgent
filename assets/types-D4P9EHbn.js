@@ -1,0 +1,1 @@
+import{r as e}from"./modelParameters-BnYkjUgj.js";var t={baseUrl:``,apiKey:``,model:``,...e,maxRounds:0,maxToolCalls:0,contextWindow:3e5,reserveTokens:32e3,keepRecentTokens:2e4,profiles:[]},n={splitRatio:.46,mobileTab:`agent`},r={console:!0,dom:!0,interaction:!0,networkMetadata:!0,screenshot:!1,storage:!0,virtualOrigin:!0,ai:!0};export{r as n,n as r,t};
